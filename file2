@@ -4,8 +4,7 @@ i (I am ingesting the data) New_Feature_branch
 
 updated the new feature branch 
 
-<<<<<<< HEAD
 ( i am fxing the bug main branch)
-=======
-(i am fixing the bugfixing2)
->>>>>>> bugfix2
+
+
+cherry picking 
